@@ -35,4 +35,3 @@ sparc-external. Add the new version number to the relevant block in the
 sync-workflow.yml file in that repository.
 
 These steps should make the system deploy the new version automatically.
-
